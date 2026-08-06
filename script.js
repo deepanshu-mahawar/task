@@ -4,14 +4,14 @@
 
     next.addEventListener("click", () => {
       track.scrollBy({
-        left: 350,
+        left: 400,
         behavior: "smooth",
       });
     });
 
     prev.addEventListener("click", () => {
       track.scrollBy({
-        left: -350,
+        left: 400,
         behavior: "smooth",
       });
     });
